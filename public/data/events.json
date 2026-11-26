@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Annual Cultural Fest",
+    "category": "Cultural",
+    "date": "2026-12-05",
+    "time": "10:00 AM - 5:00 PM",
+    "venue": "College Main Ground",
+    "seats": "150 seats",
+    "image": "images/event1.jpg",
+    "description": "A celebration of music, dance, art and the diverse talents of our students."
+  },
+  {
+    "id": 2,
+    "title": "CodeSprint Hackathon",
+    "category": "Technical",
+    "date": "2026-12-12",
+    "time": "9:00 AM - 6:00 PM",
+    "venue": "Computer Lab",
+    "seats": "60 seats",
+    "image": "images/event2.jpg",
+    "description": "Work in teams, solve creative challenges and present your technology ideas."
+  },
+  {
+    "id": 3,
+    "title": "Inter-College Sports Meet",
+    "category": "Sports",
+    "date": "2026-12-18",
+    "time": "8:00 AM - 4:00 PM",
+    "venue": "Sports Complex",
+    "seats": "120 seats",
+    "image": "images/event3.jpg",
+    "description": "Take part in friendly competitions and cheer for your college teams."
+  },
+  {
+    "id": 4,
+    "title": "Photography Workshop",
+    "category": "Workshop",
+    "date": "2027-01-08",
+    "time": "11:00 AM - 1:00 PM",
+    "venue": "Seminar Hall",
+    "seats": "40 seats",
+    "image": "images/event4.jpg",
+    "description": "Learn photography basics, composition and creative storytelling."
+  },
+  {
+    "id": 5,
+    "title": "Tech Talk: Future of AI",
+    "category": "Technical",
+    "date": "2027-01-15",
+    "time": "12:00 PM - 2:00 PM",
+    "venue": "Auditorium",
+    "seats": "100 seats",
+    "image": "images/event5.jpg",
+    "description": "Explore how artificial intelligence is changing technology and everyday life."
+  },
+  {
+    "id": 6,
+    "title": "Battle of the Bands",
+    "category": "Cultural",
+    "date": "2027-01-22",
+    "time": "3:00 PM - 7:00 PM",
+    "venue": "Open-Air Theatre",
+    "seats": "90 seats",
+    "image": "images/event6.jpg",
+    "description": "Enjoy live performances and support talented student musicians."
+  },
+  {
+    "id": 7,
+    "title": "Resume Building Session",
+    "category": "Workshop",
+    "date": "2027-02-02",
+    "time": "10:30 AM - 12:30 PM",
+    "venue": "Room 204",
+    "seats": "50 seats",
+    "image": "images/event7.jpg",
+    "description": "Understand how to prepare a clear resume and present your skills confidently."
+  },
+  {
+    "id": 8,
+    "title": "Football Championship",
+    "category": "Sports",
+    "date": "2027-02-10",
+    "time": "9:00 AM - 3:00 PM",
+    "venue": "College Football Ground",
+    "seats": "80 seats",
+    "image": "images/event8.jpg",
+    "description": "Support your teams in an exciting college football championship."
+  },
+  {
+    "id": 9,
+    "title": "Design Thinking Workshop",
+    "category": "Workshop",
+    "date": "2027-02-18",
+    "time": "1:00 PM - 3:00 PM",
+    "venue": "Innovation Lab",
+    "seats": "35 seats",
+    "image": "images/event9.jpg",
+    "description": "Practice creative problem-solving and turn simple ideas into useful solutions."
+  }
+]

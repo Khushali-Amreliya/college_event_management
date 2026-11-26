@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="College Event Management System">
+  <title>CampusConnect | College Events</title>
+
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top campus-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home"><span class="brand-mark">C</span> CampusConnect</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#registrations">My Registrations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="admin.html">Admin</a></li> -->
+          <!-- <li class="nav-item" id="authNavItem"><button class="btn btn-outline-light btn-sm px-3" type="button" data-bs-toggle="modal" data-bs-target="#authModal">Sign In</button></li> -->
+          <li class="nav-item" id="signupNavItem"><button class="btn btn-brand btn-sm px-3" type="button"
+              data-auth-tab="signup">Sign Up</button></li>
+          <li class="nav-item d-none" id="welcomeNavItem"><span class="navbar-text text-white small me-lg-2"
+              id="welcomeText"></span></li>
+          <li class="nav-item d-none" id="logoutNavItem"><button class="btn btn-outline-light btn-sm px-3" type="button"
+              id="logoutBtn">Logout</button></li>
+          <!-- <li class="nav-item"><a class="btn btn-brand btn-sm px-3" href="#events">Explore Events</a></li> -->
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="eyebrow"><span class="live-dot"></span> CAMPUS LIFE. ENDLESS MEMORIES.</span>
+            <h1 class="hero-title mt-3" data-aos="fade-up">Make every campus <span>moment</span> count.</h1>
+            <p class="hero-copy mt-3" data-aos="fade-up" data-aos-delay="150">Explore college events, register for activities, and stay connected with your
+              campus community.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4" data-aos="fade-up" data-aos-delay="250">
+              <a href="#events" class="btn btn-brand btn-lg">Explore Events <span aria-hidden="true">→</span></a>
+              <a href="#about" class="btn btn-outline-light btn-lg">About Us</a>
+            </div>
+            <div class="hero-note mt-5" data-aos="fade-up" data-aos-delay="350">
+              <div class="avatar-stack"><span>🎓</span><span>🎨</span><span>🎤</span></div>
+              <div><strong>One campus, endless experiences</strong><small class="d-block">Find something you love and
+                  join in.</small></div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-art" data-aos="fade-left" data-aos-duration="1100">
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-card art-card-main">
+                <div class="art-card-top"><span>UPCOMING HIGHLIGHT</span><span class="art-star">✦</span></div>
+                <div class="art-image">
+                  <img src="images/banner.webp" alt="College Cultural Fest"  data-aos="zoom-in">
+                </div>
+                <h3>Campus Fest</h3>
+                <p>Creativity • Cultural • Community</p>
+                <div class="art-card-bottom"><span>Be part of it</span><span>↗</span></div>
+              </div>
+              <div class="floating-chip chip-top">✦ Get involved</div>
+              <!-- <div class="floating-chip chip-bottom">♥ Discover</div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-shape"></div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="row g-3 text-center">
+          <div class="col-4">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="0"><strong>10+</strong><span>Events to explore</span></div>
+          </div>
+          <div class="col-4">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="0"><strong>All</strong><span>Interests welcome</span></div>
+          </div>
+          <div class="col-4">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="0"><strong>1</strong><span>Connected campus</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="section-padding">
+      <div class="container">
+        <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
+          <div><span class="section-kicker">WHAT'S HAPPENING</span>
+            <h2 data-aos="fade-down">Explore <span>events</span></h2>
+            <p>Find your next favourite campus experience.</p>
+          </div>
+          <span class="event-count" id="eventCount">Loading events...</span>
+        </div>
+        <div class="filter-panel row g-3 align-items-center mt-3 mb-4" data-aos="fade-up">
+          <div class="col-lg-5"><label for="searchInput" class="visually-hidden">Search events</label><input
+              type="search" id="searchInput" class="form-control form-control-lg" placeholder="Search by event name...">
+          </div>
+          <div class="col-lg-3"><label for="categoryFilter" class="visually-hidden">Filter by category</label><select
+              id="categoryFilter" class="form-select form-select-lg">
+              <option value="all">All categories</option>
+              <option value="Cultural">Cultural</option>
+              <option value="Technical">Technical</option>
+              <option value="Sports">Sports</option>
+              <option value="Workshop">Workshop</option>
+            </select></div>
+          <div class="col-lg-2"><label for="sortFilter" class="visually-hidden">Sort events</label><select
+              id="sortFilter" class="form-select form-select-lg">
+              <option value="default">Sort: Default</option>
+              <option value="date">Date: Earliest</option>
+              <option value="name">Name: A–Z</option>
+            </select></div>
+          <div class="col-lg-2"><button class="btn btn-light w-100 btn-lg" id="clearFilters" type="button">Clear
+              filters</button></div>
+        </div>
+        <div class="row g-4" id="eventsContainer">
+          <div class="col-12 text-center py-5">
+            <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div>
+            <p class="mt-2 text-muted">Loading events...</p>
+          </div>
+        </div>
+        <div id="noEvents" class="empty-state d-none">
+          <div class="empty-icon">🔎</div>
+          <h3>No events found</h3>
+          <p>Try changing your search or category filter.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="about-visual" data-aos="zoom-in" data-aos-duration="1100">
+              <img src="images/event.jpg" alt="College students enjoying campus activities" class="about-image">
+
+              <div class="about-sticker">
+                LEARN<br>CONNECT<br>CELEBRATE
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <span class="section-kicker" data-aos="fade-down">ABOUT CAMPUSCONNECT</span>
+            <h2 data-aos="fade-up">A place for all your<br><span> college events.</span></h2>
+            <p class="about-copy" data-aos="fade-up" data-aos-delay="100">CampusConnect makes it easier for students to find out about college events and
+              activities. Students can check event details, choose the activities they like and register online.
+              Everything is available in one place.</p>
+            <div class="row g-3 mt-3">
+              <div class="col-sm-6">
+                <div class="feature-line" data-aos="fade-up"><span>✓</span>
+                  <div><strong>Find Events Easily</strong><small>Browse events in one place.</small></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-line" data-aos="fade-up"><span>✓</span>
+                  <div><strong>Quick Registration</strong><small>Register using a short form.</small></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-line" data-aos="fade-up"><span>✓</span>
+                  <div><strong>Events for Everyone</strong><small>Cultural, technology, sports and more.</small></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-line" data-aos="fade-up"><span>✓</span>
+                  <div><strong>My Registrations</strong><small>View saved registrations anytime.</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My registrations -->
+    <section id="registrations" class="section-padding">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker">YOUR ACTIVITY</span>
+          <h2  data-aos="fade-up">My <span>registrations</span></h2>
+          <p>Events you have registered for on this browser.</p>
+        </div>
+        <div id="registrationsContainer" class="row g-3 mt-2"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7"><span class="section-kicker">GET IN TOUCH</span>
+            <h2  data-aos="fade-up">Have a question?<br><span>Let's connect.</span></h2>
+            <p>Have any questions about an event or registration? Feel free to contact us. We're here to help!</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="contact-card" data-aos="zoom-in" data-aos-duration="1000">
+              <div class="contact-icon">✉</div>
+              <div><small>EMAIL</small>
+                <a href="https://mail.google.com/mail/u/0/?fs=1&to=admissions@mitacsc.ac.in&su=Admission+Form+Request&body=Dear+MIT+ACSC+Admissions+Team,%0A%0AI+am+interested+in+applying+for+admission.+Please+find+my+details+below:%0A%0AFull+Name:+%0ADate+of+Birth:+%0AGender:+%0AProgram+Applying+For:+%0AContact+Number:+%0AEmail:+%0AAddress:+%0A%0AThank+you.%0A%0ARegards,%0A%5BYour+Name%5D&tf=cm"
+                  class="text-white text-decoration-none" target="_blank"><strong>admission@mitacsc.ac.in</strong></a>
+              </div>
+              <div class="contact-divider"></div>
+              <div class="contact-icon">📍</div>
+              <div>
+                <small>LOCATION</small>
+                <a href="https://maps.app.goo.gl/35MsHpFZVL8Z25TU7" class="text-white text-decoration-none"
+                  target="_blank"><strong>MIT Arts, Commerce & Science College, Alandi (D), Pune –
+                    412105,Maharashtra</strong></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2"><span>© 2026 CampusConnect. College Event
+        Management System.</span><span>Made for campus memories ✦</span></div>
+  </footer>
+
+  <!-- Sign In / Sign Up modal (front-end coursework demonstration only) -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0">
+          <div><span class="modal-label">CAMPUSCONNECT ACCOUNT</span>
+            <h3 class="modal-title mt-1" id="authModalTitle">Welcome back</h3>
+          </div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="auth-tabs mb-4"><button type="button" class="auth-tab active" id="showLoginTab">Sign
+              In</button><button type="button" class="auth-tab" id="showSignupTab">Sign Up</button></div>
+          <form id="loginForm" novalidate>
+            <div class="mb-3"><label for="loginEmail" class="form-label">Email address</label><input type="email"
+                class="form-control" id="loginEmail" placeholder="name@example.com" required>
+              <div class="invalid-feedback">Enter a valid email address.</div>
+            </div>
+            <div class="mb-3"><label for="loginPassword" class="form-label">Password</label><input type="password"
+                class="form-control" id="loginPassword" placeholder="Enter your password" required minlength="6">
+              <div class="invalid-feedback">Enter your password.</div>
+            </div>
+            <button type="submit" class="btn btn-brand w-100">Sign In</button>
+            <p class="auth-switch mt-3 mb-0">New to CampusConnect? <button type="button" class="text-link"
+                data-auth-tab="signup">Create an account</button></p>
+          </form>
+          <form id="signupForm" class="d-none" novalidate>
+            <div class="mb-3"><label for="signupName" class="form-label">Full name</label><input type="text"
+                class="form-control" id="signupName" placeholder="Enter your full name" required minlength="2">
+              <div class="invalid-feedback">Enter your full name.</div>
+            </div>
+            <div class="mb-3"><label for="signupRoll" class="form-label">Roll number</label><input type="text"
+                class="form-control" id="signupRoll" placeholder="Enter your roll number" required>
+              <div class="invalid-feedback">Enter your roll number.</div>
+            </div>
+            <div class="mb-3"><label for="signupEmail" class="form-label">Email address</label><input type="email"
+                class="form-control" id="signupEmail" placeholder="name@example.com" required>
+              <div class="invalid-feedback">Enter a valid email address.</div>
+            </div>
+            <div class="mb-3"><label for="signupPassword" class="form-label">Password</label><input type="password"
+                class="form-control" id="signupPassword" placeholder="At least 6 characters" required minlength="6">
+              <div class="invalid-feedback">Password must be at least 6 characters.</div>
+            </div>
+            <div class="mb-3"><label for="confirmPassword" class="form-label">Confirm password</label><input
+                type="password" class="form-control" id="confirmPassword" placeholder="Re-enter password" required
+                minlength="6">
+              <div class="invalid-feedback">Please confirm your password.</div>
+            </div>
+            <button type="submit" class="btn btn-brand w-100">Create Account</button>
+            <p class="auth-switch mt-3 mb-0">Already registered? <button type="button" class="text-link"
+                data-auth-tab="login">Sign in</button></p>
+          </form>
+          <!-- <p class="auth-demo-note mt-3 mb-0">Coursework demo only: account details are saved in this browser. Do not
+            use a real or reused password. This is not secure production authentication.</p> -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event details modal -->
+  <div class="modal fade" id="eventModal" tabindex="-1" aria-labelledby="eventModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0"><span class="modal-label">EVENT DETAILS</span><button type="button"
+            class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body pt-0">
+          <div class="modal-event-icon" id="modalIcon">🎉</div><span class="category-pill" id="modalCategory"></span>
+          <h3 id="eventModalTitle" class="mt-3"></h3>
+          <p id="modalDescription" class="text-muted"></p>
+          <div class="modal-info-grid">
+            <div><small>DATE</small><strong id="modalDate"></strong></div>
+            <div><small>TIME</small><strong id="modalTime"></strong></div>
+            <div><small>VENUE</small><strong id="modalVenue"></strong></div>
+            <div><small>SEATS</small><strong id="modalSeats"></strong></div>
+          </div>
+        </div>
+        <div class="modal-footer border-0"><button type="button" class="btn btn-brand w-100"
+            id="modalRegisterBtn">Register for this event</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Registration modal -->
+  <div class="modal fade" id="registrationModal" tabindex="-1" aria-labelledby="registrationModalTitle"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0">
+          <div><span class="modal-label">JOIN THE EXPERIENCE</span>
+            <h3 class="modal-title mt-1" id="registrationModalTitle">Event registration</h3>
+          </div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="selected-event-note mb-3" id="selectedEventName">Selected event</div>
+          <form id="registrationForm" novalidate>
+            <input type="hidden" id="registrationEventId">
+            <div class="mb-3"><label for="studentName" class="form-label">Full name</label><input type="text"
+                class="form-control" id="studentName" placeholder="Enter your full name" required minlength="2">
+              <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+            </div>
+            <div class="mb-3"><label for="studentEmail" class="form-label">Email address</label><input type="email"
+                class="form-control" id="studentEmail" placeholder="name@example.com" required>
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+            <div class="mb-3"><label for="studentRoll" class="form-label">Roll number</label><input type="text"
+                class="form-control" id="studentRoll" placeholder="Enter your roll number" required>
+              <div class="invalid-feedback">Please enter your roll number.</div>
+            </div>
+            <button type="submit" class="btn btn-brand w-100 mt-2">Confirm Registration</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite"
+      aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="toastMessage">Message</div><button type="button"
+          class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- jQuery, Bootstrap JS and project JavaScript -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      AOS.init({
+        duration: 900,
+        easing: "ease-out-cubic",
+        once: true,
+        offset: 80,
+        mirror: false,
+        disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      });
+
+      // Event cards are loaded dynamically, so add AOS attributes when they appear.
+      const eventsContainer = document.getElementById("eventsContainer");
+
+      function animateEventCards() {
+        if (!eventsContainer) return;
+
+        const cards = eventsContainer.children;
+        Array.from(cards).forEach(function (card, index) {
+          if (!card.hasAttribute("data-aos")) {
+            card.setAttribute("data-aos", "fade-up");
+            card.setAttribute("data-aos-delay", String((index % 4) * 100));
+            card.setAttribute("data-aos-duration", "800");
+          }
+        });
+
+        AOS.refreshHard();
+      }
+
+      if (eventsContainer) {
+        const observer = new MutationObserver(animateEventCards);
+        observer.observe(eventsContainer, { childList: true });
+        animateEventCards();
+      }
+    });
+  </script>
+</body>
+
+</html>
